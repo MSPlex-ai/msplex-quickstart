@@ -1,4 +1,4 @@
-# MSPlex Quickstart 🚀
+# MSPlex Quickstart 
 
 Welcome to the **MSPlex.ai** starter kit. This repository provides the configuration files and examples needed to connect your AI agents (Claude, Cursor, custom Python scripts) to the MSPlex Managed Gateway.
 
