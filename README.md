@@ -1,4 +1,4 @@
-# MSPlex Quickstart 
+# MSPlex Quickstart
 
 Welcome to the **MSPlex.ai** starter kit. This repository provides the configuration files and examples needed to connect your AI agents (Claude, Cursor, custom Python scripts) to the MSPlex Managed Gateway.
 
@@ -32,3 +32,22 @@ To give Claude access to your MSP stack, add the MSPlex connector to your `claud
     }
   }
 }
+```
+
+### 3. Supported Tools (Current Build)
+| Tool | Capabilities |
+| :--- | :--- |
+| **HaloPSA** | Ticket management, client lookups, time entries |
+| **Hudu** | Asset retrieval, documentation search, credential access |
+| **IT Glue** | Organization data, flexible assets, configurations |
+| **ConnectWise** | Service boards, company management |
+| **PAX8** | Subscription data, license management |
+
+## 🔒 Security First
+MSPlex is built inside a 22-year-old MSP environment. We prioritize:
+* **Zero-Trust Architecture:** Your credentials stay in our encrypted vault; your AI agent only sees the gateway endpoint.
+* **Audit Logs:** Every tool call is logged and metered for compliance.
+
+---
+Built with ❤️ in Dallas, Texas by [Brian Desmot](https://linkedin.com/in/briandesmot) and the MSPlex team.
+```
